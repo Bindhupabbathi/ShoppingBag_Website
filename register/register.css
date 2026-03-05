@@ -1,0 +1,82 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#registerPage {
+    width: 400px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 20px;
+    box-shadow: 0px 0px 8px lightgrey;
+    border-radius: 9px;
+    background-color: rgb(249, 251, 253);
+}
+
+#registerPage h1,
+p {
+    text-align: left;
+}
+
+#formContainer {
+    margin: 5px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 700px;
+    padding: 10px;
+
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.form-group input,
+label {
+    margin: 4px;
+}
+
+#formContainer button {
+    width: 30%;
+    margin: 5px auto;
+    padding: 8px;
+    border: none;
+    background-color: blue;
+    color: white;
+    border-radius: 7px;
+}
+
+.form-group input {
+    padding: 7px 15px;
+    border: none;
+    background-color: rgb(245, 244, 244);
+    border-radius: 5px;
+}
+
+input::placeholder {
+    color: rgb(200, 199, 199);
+}
+
+label {
+    font-size: 17px;
+}
+
+input:focus-within {
+    outline: none;
+}
